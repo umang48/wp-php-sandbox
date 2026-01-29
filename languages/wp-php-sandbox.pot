@@ -1,0 +1,204 @@
+# WP PHP Sandbox (with Shortcodes) Language Template
+# Copyright (C) 2024 Your Name
+# This file is distributed under the same license as the WP PHP Sandbox plugin.
+msgid ""
+msgstr ""
+"Project-Id-Version: WP PHP Sandbox (with Shortcodes) 1.0.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2024-01-01 12:00+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "PHP Sandbox"
+msgstr ""
+
+msgid "You do not have permission to execute PHP code."
+msgstr ""
+
+msgid "No code provided for execution."
+msgstr ""
+
+msgid "Code contains dangerous function or pattern: %s"
+msgstr ""
+
+msgid "Function not allowed: %s"
+msgstr ""
+
+msgid "Parse Error: "
+msgstr ""
+
+msgid "Fatal Error: "
+msgstr ""
+
+msgid "Exception: "
+msgstr ""
+
+msgid "No PHP code provided."
+msgstr ""
+
+msgid "Security verification failed."
+msgstr ""
+
+msgid "PHP Code:"
+msgstr ""
+
+msgid "Result:"
+msgstr ""
+
+msgid "Error:"
+msgstr ""
+
+msgid "Security Settings"
+msgstr ""
+
+msgid "Allowed Functions"
+msgstr ""
+
+msgid "Required Capability"
+msgstr ""
+
+msgid "Execution Settings"
+msgstr ""
+
+msgid "Execution Timeout (seconds)"
+msgstr ""
+
+msgid "Memory Limit"
+msgstr ""
+
+msgid "Enable Logging"
+msgstr ""
+
+msgid "Execute Code"
+msgstr ""
+
+msgid "Settings"
+msgstr ""
+
+msgid "Execution Logs"
+msgstr ""
+
+msgid "Help"
+msgstr ""
+
+msgid "Enter your PHP code here (without <?php tags)..."
+msgstr ""
+
+msgid "Arguments"
+msgstr ""
+
+msgid "Optional: Variables to pass to the code (URL query format)."
+msgstr ""
+
+msgid "Execution Result"
+msgstr ""
+
+msgid "Clear Logs"
+msgstr ""
+
+msgid "Are you sure you want to clear all logs?"
+msgstr ""
+
+msgid "No execution logs found."
+msgstr ""
+
+msgid "Timestamp"
+msgstr ""
+
+msgid "User"
+msgstr ""
+
+msgid "Code"
+msgstr ""
+
+msgid "Logs cleared successfully."
+msgstr ""
+
+msgid "Available Shortcodes"
+msgstr ""
+
+msgid "You can use the following shortcodes in your posts and pages:"
+msgstr ""
+
+msgid "Basic Usage"
+msgstr ""
+
+msgid "With Attributes"
+msgstr ""
+
+msgid "Available Attributes"
+msgstr ""
+
+msgid "Security Notes"
+msgstr ""
+
+msgid "Only users with the required capability can execute PHP code."
+msgstr ""
+
+msgid "Dangerous functions are automatically blocked."
+msgstr ""
+
+msgid "Code execution is limited by timeout and memory limits."
+msgstr ""
+
+msgid "All executions are logged for security auditing."
+msgstr ""
+
+msgid "Example Codes"
+msgstr ""
+
+msgid "Simple Output"
+msgstr ""
+
+msgid "Array Operations"
+msgstr ""
+
+msgid "Math Calculations"
+msgstr ""
+
+msgid "No code provided."
+msgstr ""
+
+msgid "Code executed successfully!"
+msgstr ""
+
+msgid "Configure security settings for PHP code execution."
+msgstr ""
+
+msgid "Configure execution environment settings."
+msgstr ""
+
+msgid "Enter one function name per line. Leave empty to allow basic functions only."
+msgstr ""
+
+msgid "Subscriber (read)"
+msgstr ""
+
+msgid "Contributor (edit_posts)"
+msgstr ""
+
+msgid "Author (publish_posts)"
+msgstr ""
+
+msgid "Editor (edit_others_posts)"
+msgstr ""
+
+msgid "Administrator (manage_options)"
+msgstr ""
+
+msgid "Minimum user capability required to execute PHP code."
+msgstr ""
+
+msgid "Maximum execution time in seconds (1-30)."
+msgstr ""
+
+msgid "Memory limit for code execution."
+msgstr ""
+
+msgid "Enable logging of all code executions for security auditing."
+msgstr ""

@@ -1,0 +1,129 @@
+/* WP PHP Sandbox Admin Styles */
+
+.wp-php-sandbox-execute-tab {
+    max-width: 1000px;
+}
+
+.wp-php-sandbox-execute-tab textarea#php-code {
+    font-family: Monaco, Consolas, "Andale Mono", "DejaVu Sans Mono", monospace;
+    font-size: 13px;
+    line-height: 1.4;
+    background: #f8f8f8;
+    border: 1px solid #ddd;
+    border-radius: 3px;
+}
+
+.wp-php-sandbox-execute-tab textarea#php-code:focus {
+    border-color: #0073aa;
+    box-shadow: 0 0 2px rgba(0, 115, 170, 0.8);
+}
+
+#execution-result-static {
+    margin-top: 20px;
+}
+
+#execution-result-static pre {
+    background: #f8f8f8;
+    border: 1px solid #ddd;
+    padding: 15px;
+    border-radius: 3px;
+    overflow-x: auto;
+    font-family: Monaco, Consolas, "Andale Mono", "DejaVu Sans Mono", monospace;
+    font-size: 13px;
+    line-height: 1.4;
+    white-space: pre-wrap;
+    word-wrap: break-word;
+}
+
+.wp-php-sandbox-logs table {
+    margin-top: 20px;
+}
+
+.wp-php-sandbox-logs td {
+    vertical-align: top;
+}
+
+.wp-php-sandbox-logs code {
+    background: #f8f8f8;
+    padding: 2px 4px;
+    border-radius: 2px;
+    font-size: 11px;
+}
+
+.wp-php-sandbox-help {
+    max-width: 1000px;
+}
+
+.wp-php-sandbox-help pre {
+    background: #f8f8f8;
+    border: 1px solid #ddd;
+    padding: 15px;
+    border-radius: 3px;
+    overflow-x: auto;
+    font-family: Monaco, Consolas, "Andale Mono", "DejaVu Sans Mono", monospace;
+    font-size: 13px;
+    line-height: 1.4;
+}
+
+.wp-php-sandbox-help h4 {
+    margin-top: 30px;
+    margin-bottom: 10px;
+}
+
+.wp-php-sandbox-help ul {
+    margin-left: 20px;
+}
+
+.wp-php-sandbox-help li {
+    margin-bottom: 5px;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+    .wp-php-sandbox-execute-tab textarea#php-code {
+        width: 100%;
+        min-height: 200px;
+    }
+
+    .wp-php-sandbox-logs table {
+        font-size: 12px;
+    }
+}
+
+/* Notice styling */
+.notice.wp-php-sandbox-notice {
+    border-left-color: #0073aa;
+}
+
+.notice.wp-php-sandbox-notice.notice-error {
+    border-left-color: #dc3232;
+}
+
+.notice.wp-php-sandbox-notice.notice-success {
+    border-left-color: #46b450;
+}
+
+/* Loading state */
+.wp-php-sandbox-loading {
+    opacity: 0.6;
+    pointer-events: none;
+}
+
+.wp-php-sandbox-loading::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 20px;
+    height: 20px;
+    margin: -10px 0 0 -10px;
+    border: 2px solid #f3f3f3;
+    border-top: 2px solid #0073aa;
+    border-radius: 50%;
+    animation: wp-php-sandbox-spin 1s linear infinite;
+}
+
+@keyframes wp-php-sandbox-spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
